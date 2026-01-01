@@ -227,6 +227,9 @@ When using horizontal layout, you can align buttons to the left, center, or righ
 
 Neo Shelf allows you to customize which mouse actions trigger which behaviors.
 
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/4cd95215-4be2-413f-8066-ff8cab34e27d" />
+
+
 ### Opening Trigger Settings
 
 1. Open the manager
